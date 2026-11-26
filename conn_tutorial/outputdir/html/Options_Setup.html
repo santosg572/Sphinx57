@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="sp" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Options Setup &#8212; документација conn_tutorial 01</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=5ecbeea2" />
+    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=12dfc556" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=26ee79ed" />
+    <script src="_static/documentation_options.js?v=cb95fe6c"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <link rel="index" title="Индекс" href="genindex.html" />
+    <link rel="search" title="Претрага" href="search.html" />
+    <link rel="next" title="Step two: denoising (define, explore, and remove possible confounds)" href="Step_two.html" />
+    <link rel="prev" title="conn_tutorial documentation" href="index.html" />
+   
+  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="options-setup">
+<h1>Options Setup<a class="headerlink" href="#options-setup" title="Link to this heading">¶</a></h1>
+<p>Click on the Options button for additional analysis options. Select the type of analyses that you wish to perform (ROI-to-ROI, seed-to-voxel, and
+voxel-to-voxel). For voxel-based analyses define the desired analysis space (by default volume-based analyses using isotropic 2mm voxels; you may
+indicate surfacebased analyses only if you have selected Freesurfer generated structural volumes for all of your subjects) as well as the type of
+analysis mask to be used (by default a gray matter template mask).</p>
+<p>Last select if you wish optional/additional output files to be created by the toolbox during the Setup and Denoising steps (these are files that are not
+necessary for any of the CONN-based analyses, but could be useful for example if you plan to export some of the toolbox intermediate results to other
+packages; e.g. confound-corrected BOLD timeseries, first-level seed-to-voxel r- or p-maps, etc.).</p>
+<p>When finished defining the experiment data in the Setup tab press Done in order to run the Setup processing pipeline.</p>
+<p>This will import the functional data for each session. If the gray/white/CSF ROIs have not been defined before, this step will perform segmentation of
+the structural data in order to define these masks (in this case, after this process is finished come back to Setup to inspect the resulting ROIs for
+possible inconsistencies). Last, this step will also extract the voxel-level and ROI-level time-series for each session (performing PCA on the
+within-ROI activations when appropriate). All of this information will be then propagated to the Denoising tab (see below) which will become
+active/available allowing you to proceed with the next step in your processing/analysis pipeline (denoising your data).</p>
+<p>If, at some later point after having already run this Setup step, you need to go back and modify any of the information in the Setup tab (with the
+exception of Setup.Covariates 2nd -level), after making those changes in the Setup tab remember to click on Done again in order to propagate those
+changes to the Denoising tab again (you may select the option ‘do not overwrite (skip already processed subjects/ROIs)’ if the modifications in the
+Setup tab consisted simply in adding new subjects and/or defining new ROIs, since in those cases there is no need to repeat this step for the already
+processed subjects/ROIs). Note that the same will need to be done in the Denoising tab in order to propagate those changes to the first-level analysis
+tab, etc.</p>
+<p>The Save / Save as button will save the CONN project setup configurations in a .mat file, which can be loaded later (Load button). Note that in addition
+to your manually saving your project, this .mat file will also be automatically saved each time the Done button is pressed on any of the Setup,
+Denoising, First-level analyses, or Second-level results tabs.</p>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="index.html">conn_tutorial</a></h1>
+
+
+
+
+
+
+
+
+<h3>Навигација</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Options Setup</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Step_two.html">Step two: denoising (define, explore, and remove possible confounds)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="CONN_functional_connectivity_toolbox_V22.html">CONN functional connectivity toolbox: RRID:SCR_009550, Version 22</a></li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="index.html" title="претходна глава">conn_tutorial documentation</a></li>
+      <li>Next: <a href="Step_two.html" title="наредна глава">Step two: denoising (define, explore, and remove possible confounds)</a></li>
+  </ul></li>
+</ul>
+</div>
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Брза претрага</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Тражи" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+
+
+
+
+
+
+
+
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="footer">
+      &#169;2026, Leopoldo.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 7.4.7</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 0.7.16</a>
+      
+      |
+      <a href="_sources/Options_Setup.rst.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

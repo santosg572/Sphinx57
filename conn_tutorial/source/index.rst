@@ -15,5 +15,7 @@ documentation for details.
    :maxdepth: 2
    :caption: Contents:
 
+   Options_Setup.rst
+   Step_two.rst
    CONN_functional_connectivity_toolbox_V22
 
